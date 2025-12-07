@@ -2,11 +2,10 @@
 ## Quick start
 - Create a virtual env and install deps: `pip install -r requirements.txt`
 - Copy `.env.example` (or create `.env`) and set:
-  - `ENVIRONMENT=development` (auto-creates the SQLite DB on boot)
   - `DATABASE_URL=sqlite:///test.db` (or your DB URL)
   - `JWT_SECRET_KEY=<your-secret>`
   - `JWT_ALGORITHM=HS256`
-- Run the app: `uvicorn app.main:app --reload`
+- Run the app: `fastapi dev app/main.py`
 - Docs live at `http://localhost:8000/api/v1/docs` (ReDoc at `/api/v1/redoc`).
 
 ## Auth flow
